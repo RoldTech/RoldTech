@@ -7,7 +7,7 @@
 ## Objective
 
 SOC Analyst with hands-on experience in network operations, phishing and email header analysis, incident triage, and vulnerability assessment. Currently working in a Network Operations Center, handling 200+ incidents and service requests per week while meeting SLAs. I also build my own security tooling, including a SIEM-style log analysis platform and a machine-learning phishing detector, to sharpen my detection and response skills.
-
+Experience with MSP tools like ConnectWise, Salesforce.
 ## Skills
 
 | Skill | Associated Project / Experience |
