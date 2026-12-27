@@ -1,12 +1,13 @@
 # Hi, I'm Harold
 
+[![Portfolio](https://img.shields.io/badge/-Portfolio-2E7D32?&style=for-the-badge&logo=vercel&logoColor=white)](https://haroldtacastacas.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harold-tacastacas-9a7083241)
 [![Email](https://img.shields.io/badge/-Email-D14836?&style=for-the-badge&logo=gmail&logoColor=white)](mailto:haroldtacastacas61@gmail.com)
 [![CentralSOC](https://img.shields.io/badge/-CentralSOC_Live_Demo-000000?&style=for-the-badge&logo=vercel&logoColor=white)](https://central-soc.vercel.app)
 
 ## Objective
 
-SOC Analyst with hands-on experience in network operations, phishing and email header analysis, incident triage, and vulnerability assessment. Currently working in a Network Operations Center, handling 200+ incidents and service requests per week while meeting SLAs. I also build my own security tooling, including a SIEM-style log analysis platform and a machine-learning phishing detector, to sharpen my detection and response skills.
+SOC Analyst at Radenta Technologies Inc. and CompTIA Security+ certified, with hands-on experience in network operations, phishing and email header analysis, incident triage, and vulnerability assessment. Previously worked in a Network Operations Center, handling 200+ incidents and service requests per week while meeting SLAs. I also build my own security tooling, including a SIEM-style log analysis platform and a machine-learning phishing detector, to sharpen my detection and response skills.
 Experience with MSP tools like ConnectWise, Salesforce.
 ## Skills
 
@@ -98,12 +99,14 @@ Experience with MSP tools like ConnectWise, Salesforce.
 
 ## Certifications
 
+![CompTIA Security+](https://img.shields.io/badge/-CompTIA_Security%2B-C8202F?&style=for-the-badge&logo=comptia&logoColor=white)
 [![ISC2 CC](https://img.shields.io/badge/-ISC2_Certified_in_Cybersecurity-0072B1?&style=for-the-badge&logoColor=white)](https://www.credly.com/badges/191168fd-5bfb-4fc0-a089-256ee138a442/public_url)
 [![Google Cybersecurity](https://img.shields.io/badge/-Google_Cybersecurity_Professional_v.2-4285F4?&style=for-the-badge&logo=google&logoColor=white)](https://www.credly.com/badges/7271f8e8-6b2c-409d-9c02-7596e5694586/public_url)
 ![CNSP](https://img.shields.io/badge/-CNSP_with_Merit-B22222?&style=for-the-badge&logoColor=white)
 
 | Certification | Issuer | Issued | Expires | Credential |
 |---|---|---|---|---|
+| CompTIA Security+ | CompTIA | Dec 2026 | Dec 2029 | ID e2832b64-9b41-4137-bd1a-39a1fd9f11ab |
 | ISC2 Certified in Cybersecurity (CC) | ISC2 | Jul 2026 | Jul 2029 | [ID 2249682](https://www.credly.com/badges/191168fd-5bfb-4fc0-a089-256ee138a442/public_url) |
 | Google Cybersecurity Professional Certificate (v.2) | Google | Jan 2026 | None | [ID 4E5AEU8M7VXE](https://www.credly.com/badges/7271f8e8-6b2c-409d-9c02-7596e5694586/public_url) |
 | Certified Network Security Practitioner (CNSP) with Merit | The SecOps Group | Dec 2025 | None | ID 10838542 |
@@ -116,7 +119,8 @@ Experience with MSP tools like ConnectWise, Salesforce.
 
 ## Experience
 
-- **Network Operations Center, Granite Telecommunications** (12/2025 – Present)
+- **SOC Analyst, Radenta Technologies Inc.** (Present)
+- **Network Operations Center, Granite Telecommunications** (started 12/2025)
 - **Threat and Vulnerability Analyst, Arielus Software Inc.** (02/2025 – 05/2025)
 
 ## Education
